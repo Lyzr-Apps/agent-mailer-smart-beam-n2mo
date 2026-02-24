@@ -1,0 +1,25 @@
+{
+  "agent_name": "Email Digest Agent",
+  "agent_id": "699d47c1b180522b55d44678",
+  "description": "Formats researched AI news into a clean bullet-point email with headlines and links, then sends the digest to the configured recipient via Gmail",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "has_module_outputs": false,
+  "response_schema": {
+    "email_sent": "boolean",
+    "recipient": "string",
+    "subject": "string",
+    "items_included": "number",
+    "sent_at": "string",
+    "status_message": "string"
+  },
+  "example_response": {
+    "email_sent": true,
+    "recipient": "sample string",
+    "subject": "sample string",
+    "items_included": 0,
+    "sent_at": "sample string",
+    "status_message": "sample string"
+  }
+}

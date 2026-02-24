@@ -1,0 +1,40 @@
+{
+  "agent_name": "AI News Coordinator",
+  "agent_id": "699d47d3baf0a6ab6d7f975c",
+  "description": "Coordinates the news research and email delivery workflow \u2014 routes research results to the email agent and ensures a complete digest is compiled and sent",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "digest_status": "string",
+    "news_count": "number",
+    "recipient_email": "string",
+    "news_items": [
+      {
+        "headline": "string",
+        "summary": "string",
+        "source_url": "string",
+        "category": "string"
+      }
+    ],
+    "email_subject": "string",
+    "sent_at": "string",
+    "status_message": "string"
+  },
+  "example_response": {
+    "digest_status": "sample string",
+    "news_count": 0,
+    "recipient_email": "sample string",
+    "news_items": [
+      {
+        "headline": "sample string",
+        "summary": "sample string",
+        "source_url": "sample string",
+        "category": "sample string"
+      }
+    ],
+    "email_subject": "sample string",
+    "sent_at": "sample string",
+    "status_message": "sample string"
+  }
+}

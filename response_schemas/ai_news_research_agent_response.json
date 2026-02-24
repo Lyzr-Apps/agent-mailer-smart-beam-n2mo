@@ -1,0 +1,33 @@
+{
+  "agent_name": "AI News Research Agent",
+  "agent_id": "699d47b057d5fd468c9cf678",
+  "description": "Searches the web for the latest breaking AI news, extracting headlines, summaries, and source links",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "has_module_outputs": false,
+  "response_schema": {
+    "news_items": [
+      {
+        "headline": "string",
+        "summary": "string",
+        "source_url": "string",
+        "category": "string"
+      }
+    ],
+    "total_items": "number",
+    "search_timestamp": "string"
+  },
+  "example_response": {
+    "news_items": [
+      {
+        "headline": "sample string",
+        "summary": "sample string",
+        "source_url": "sample string",
+        "category": "sample string"
+      }
+    ],
+    "total_items": 0,
+    "search_timestamp": "sample string"
+  }
+}

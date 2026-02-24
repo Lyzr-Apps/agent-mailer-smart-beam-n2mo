@@ -1,0 +1,37 @@
+{
+  "agents": {
+    "research_agent": {
+      "id": "699d47b057d5fd468c9cf678",
+      "name": "AI News Research Agent",
+      "type": "sub-agent",
+      "provider": "Perplexity",
+      "model": "sonar-pro"
+    },
+    "email_agent": {
+      "id": "699d47c1b180522b55d44678",
+      "name": "Email Digest Agent",
+      "type": "sub-agent",
+      "provider": "OpenAI",
+      "model": "gpt-4.1",
+      "tools": ["GMAIL_SEND_EMAIL"]
+    },
+    "manager_agent": {
+      "id": "699d47d3baf0a6ab6d7f975c",
+      "name": "AI News Coordinator",
+      "type": "manager",
+      "provider": "OpenAI",
+      "model": "gpt-4.1",
+      "managed_agents": [
+        "699d47b057d5fd468c9cf678",
+        "699d47c1b180522b55d44678"
+      ]
+    }
+  },
+  "schedule": {
+    "schedule_id": "699d47d9399dfadeac38ed1b",
+    "agent_id": "699d47d3baf0a6ab6d7f975c",
+    "cron_expression": "*/10 * * * *",
+    "timezone": "UTC",
+    "is_active": false
+  }
+}
